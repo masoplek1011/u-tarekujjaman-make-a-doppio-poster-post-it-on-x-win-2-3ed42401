@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&amp;family=Noto+Sans+Bengali:wght@400;600;700&amp;display=swap');
+      .outfit { font-family: 'Outfit', 'Noto Sans Bengali', sans-serif; }
+      .bengali { font-family: 'Noto Sans Bengali', 'Outfit', sans-serif; }
+    </style>
+  </defs>
+
+  <!-- warm light background -->
+  <rect width="1200" height="675" fill="#FBF5EC"/>
+  <circle cx="1120" cy="70" r="150" fill="#F0664A" opacity="0.07"/>
+  <circle cx="60" cy="620" r="130" fill="#3B2C56" opacity="0.06"/>
+  <circle cx="1150" cy="600" r="90" fill="#F4A47E" opacity="0.18"/>
+
+  <!-- official Doppio logo, unaltered, top-left -->
+  <svg x="48" y="34" width="264" height="80" viewBox="0 0 330 100"><defs><clipPath id="y"><circle cx="42" cy="46" r="26"/></clipPath></defs><circle cx="42" cy="46" r="26" fill="#3B2C56"/><circle cx="62" cy="58" r="22" fill="#F0664A"/><circle cx="62" cy="58" r="22" fill="#F4A47E" clip-path="url(#y)"/><text x="100" y="68" font-family="Outfit" font-weight="700" font-size="50" fill="#3B2C56">Dop<tspan fill="#F0664A">p</tspan>io</text></svg>
+
+  <!-- kicker -->
+  <text x="600" y="168" text-anchor="middle" class="outfit" font-size="21" font-weight="700" letter-spacing="4" fill="#F0664A">AI NOTE TAKER FOR MEETINGS, CLASSES &amp; CALLS</text>
+
+  <!-- headline -->
+  <text x="600" y="228" text-anchor="middle" class="outfit" font-size="56" font-weight="800" fill="#3B2C56">Your meetings, transcribed in</text>
+  <text x="600" y="292" text-anchor="middle" class="outfit" font-size="56" font-weight="800" fill="#3B2C56">60+ languages — even <tspan fill="#F0664A">mid-sentence.</tspan></text>
+
+  <!-- transcript card -->
+  <rect x="170" y="322" width="860" height="158" rx="18" fill="#FFFFFF" stroke="#EFE3D3" stroke-width="1.5"/>
+  <circle cx="202" cy="352" r="6" fill="#F0664A"/>
+  <text x="218" y="358" class="outfit" font-size="15" font-weight="700" letter-spacing="2" fill="#8A7B6B">LIVE TRANSCRIPT &#183; BANGLA + ENGLISH</text>
+  <text x="986" y="358" text-anchor="end" class="outfit" font-size="15" font-weight="600" fill="#8A7B6B">Rafi &#183; 04:12</text>
+  <text x="202" y="406" class="bengali" font-size="27" font-weight="600" fill="#3B2C56">&#2438;&#2455;&#2494;&#2478;&#2496;&#2453;&#2494;&#2482;&#2503;&#2480; deadline-&#2463;&#2494;, we need to move it to Friday, &#2464;&#2495;&#2453; &#2438;&#2459;&#2503;?</text>
+  <text x="202" y="448" class="outfit" font-size="19" font-weight="400" fill="#6E6258">“Summary + action items land right after the meeting.”</text>
+
+  <!-- badges -->
+  <g>
+    <rect x="392" y="508" width="188" height="44" rx="22" fill="#3B2C56"/>
+    <text x="486" y="537" text-anchor="middle" class="outfit" font-size="19" font-weight="700" fill="#F3EEE9">No bot joins</text>
+    <rect x="596" y="508" width="212" height="44" rx="22" fill="#FFFFFF" stroke="#3B2C56" stroke-width="1.5"/>
+    <text x="702" y="537" text-anchor="middle" class="outfit" font-size="19" font-weight="700" fill="#3B2C56">Audio never stored</text>
+  </g>
+
+  <!-- CTA -->
+  <rect x="430" y="580" width="340" height="56" rx="28" fill="#F0664A"/>
+  <text x="600" y="616" text-anchor="middle" class="outfit" font-size="23" font-weight="700" fill="#FFFFFF">Free 2 hours/month, no card.</text>
+  <text x="600" y="660" text-anchor="middle" class="outfit" font-size="16" font-weight="600" letter-spacing="1" fill="#8A7B6B">heydoppio.com</text>
+</svg>
